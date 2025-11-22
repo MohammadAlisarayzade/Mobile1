@@ -18,7 +18,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         
-        // نمایش پیام Toast
+        
         Toast.makeText(this, "onCreate", Toast.LENGTH_SHORT).show();
 
         editTextPassword = findViewById(R.id.editTextPassword);
